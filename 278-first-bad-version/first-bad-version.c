@@ -7,7 +7,7 @@ int firstBadVersion(int n) {
     int mid;
     int ans=n;
     while(start<=end){
-        mid = start + (end - start)/2;;
+       mid = start + (end - start)/2;
         if(isBadVersion(mid)==true){
             ans=mid;
             end=mid-1;
